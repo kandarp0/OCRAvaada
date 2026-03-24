@@ -1,0 +1,5 @@
+{
+  "name": "AvaadaOCR ",
+  "description": "A high-precision invoice and bill extraction tool with a Notion-inspired interface, powered by Tesseract.js and Gemini AI.",
+  "requestFramePermissions": []
+}
